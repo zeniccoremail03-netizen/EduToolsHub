@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - EduToolsHub</title>
+  <meta name="description" content="Read the Privacy Policy for EduToolsHub. Learn how we handle your templates and localStorage draft saving.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 flex flex-col min-h-screen">
+
+  <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900 font-display">
+        <i data-lucide="graduation-cap" class="w-6 h-6 text-blue-600"></i>
+        <span>EduTools<span class="text-blue-600">Hub</span></span>
+      </a>
+      <a href="index.html" class="text-sm font-semibold text-blue-600 hover:text-blue-700 transition flex items-center gap-1">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-4xl mx-auto px-6 py-12">
+    <div class="bg-white rounded-3xl p-8 md:p-12 border border-slate-100 shadow-sm">
+      <h1 class="text-4xl font-display font-bold text-slate-900 mb-6">Privacy Policy</h1>
+      <p class="text-sm text-slate-400 font-mono mb-8">Last Updated: July 9, 2026</p>
+
+      <div class="space-y-6 text-slate-600 leading-relaxed">
+        <section>
+          <h2 class="text-xl font-display font-semibold text-slate-800 mb-2">1. Overview</h2>
+          <p>
+            At EduToolsHub, we take your privacy seriously. This Policy explains how we handle your drafts, documents, and interactions.
+            Our website is dedicated to offering completely free academic document builders (CV, Exam papers, Certificate builders) with no logins or registration required.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-display font-semibold text-slate-800 mb-2">2. LocalStorage Draft Saving</h2>
+          <p>
+            We use browser-based <strong>localStorage</strong> to store your template settings, drafts, and form inputs. This storage occurs entirely on your local machine. None of your document data is sent to our servers or processed externally. You can clear this data at any time by clicking "Reset Tool" inside our apps, or clearing your browser cookies and storage.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-display font-semibold text-slate-800 mb-2">3. File Uploads & Profile Pictures</h2>
+          <p>
+            When you upload logos, profile photos, or watermarks to any tool, the images are converted to Base64 encoded strings and stored purely within your local browser's memory and state. We do not upload, collect, or store these files on any cloud servers.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-display font-semibold text-slate-800 mb-2">4. Third-Party Advertising (Adsterra)</h2>
+          <p>
+            EduToolsHub displays advertisements served by third-party ad networks, including Adsterra. These providers may use cookies, device identifiers, or web beacons to collect non-personal data (such as IP address, browser type, and click history) to customize and measure ad performance.
+          </p>
+          <p class="mt-2">
+            You can manage tracking cookies directly through your browser's privacy settings.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-display font-semibold text-slate-800 mb-2">5. Children's Privacy</h2>
+          <p>
+            Since we do not collect any personal identifier data on our servers, EduToolsHub is safe and compliant for school students, teachers, and kids. No registration means no profile generation.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>&copy; 2026 EduToolsHub. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+        <a href="about.html" class="hover:text-white transition">About Us</a>
+        <a href="contact.html" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="ads.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+      if (window.EduToolsAds) {
+        window.EduToolsAds.initBackgroundAds();
+      }
+    });
+  </script>
+</body>
+</html>

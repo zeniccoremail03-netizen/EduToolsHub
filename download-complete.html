@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Completed - EduToolsHub</title>
+  <meta name="description" content="Your document is downloading. Thank you for using EduToolsHub for free school and college templates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Premium style, 3D buttons, and glassmorphism */
+    .btn-3d {
+      position: relative;
+      transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 4px 0 0 rgb(37 99 235);
+    }
+    .btn-3d:active {
+      transform: translateY(4px);
+      box-shadow: 0 0px 0 0 rgb(37 99 235);
+    }
+    .btn-3d-secondary {
+      position: relative;
+      transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 4px 0 0 rgb(209 213 219);
+    }
+    .btn-3d-secondary:active {
+      transform: translateY(4px);
+      box-shadow: 0 0px 0 0 rgb(209 213 219);
+    }
+    @keyframes checkmark-draw {
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes scale-in {
+      0% { transform: scale(0); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-scale-in {
+      animation: scale-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-check {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: checkmark-draw 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 flex flex-col min-h-screen relative overflow-x-hidden">
+
+  <!-- Sticky Top Ad Area (320x50) -->
+  <div class="bg-white border-b border-slate-100 py-1 flex justify-center sticky top-0 z-40 w-full shadow-sm">
+    <div id="sticky-top-ad" class="w-full max-w-[320px]"></div>
+  </div>
+
+  <main class="flex-grow flex flex-col items-center justify-center px-4 py-8">
+    <div class="max-w-2xl w-full bg-white/75 backdrop-blur-md rounded-3xl p-8 border border-white shadow-xl flex flex-col items-center text-center animate-scale-in relative">
+      
+      <!-- Success Icon -->
+      <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mb-6 shadow-inner">
+        <svg class="w-10 h-10 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+          <path class="animate-check" stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <!-- Title & Message -->
+      <h1 class="text-3xl font-display font-bold text-slate-900 tracking-tight mb-2">Export Complete!</h1>
+      <p class="text-slate-600 max-w-md mb-6 leading-relaxed">
+        Your document has been successfully processed and is ready. If the download did not start automatically, please check your browser downloads.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 w-full justify-center mb-8">
+        <button onclick="handleCreateAnother()" class="btn-3d px-8 py-3 bg-blue-600 text-white font-medium rounded-xl hover:bg-blue-700 active:translate-y-[4px] cursor-pointer flex items-center justify-center gap-2">
+          <i data-lucide="plus-circle" class="w-5 h-5"></i> Create Another Document
+        </button>
+        <button onclick="handleGoHome()" class="btn-3d-secondary px-8 py-3 bg-white border border-slate-200 text-slate-700 font-medium rounded-xl hover:bg-slate-50 active:translate-y-[4px] cursor-pointer flex items-center justify-center gap-2">
+          <i data-lucide="home" class="w-5 h-5"></i> Go to Homepage
+        </button>
+      </div>
+
+      <!-- Native Banner Ad Placement -->
+      <div class="w-full my-4">
+        <div id="native-ad-container"></div>
+      </div>
+
+      <!-- Side-by-Side Content: Social share & 300x250 Banner Ad -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full items-start mt-4">
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 text-left">
+          <h2 class="text-lg font-display font-semibold text-slate-800 mb-3 flex items-center gap-2">
+            <i data-lucide="heart" class="w-5 h-5 text-red-500 fill-red-500"></i> Share the Love
+          </h2>
+          <p class="text-xs text-slate-500 mb-4">
+            EduToolsHub is 100% free with no sign-ups. Share it with your classmates and teachers to help us grow!
+          </p>
+          <div class="flex flex-col gap-2">
+            <a href="https://api.whatsapp.com/send?text=I%20just%20created%20a%20professional%20academic%20template%20on%20EduToolsHub.%20Try%20it%20for%20free:%20https://edutoolshub.com" target="_blank" class="flex items-center gap-3 px-4 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold rounded-xl transition duration-200">
+              <i data-lucide="message-square" class="w-4 h-4"></i> Share on WhatsApp
+            </a>
+            <a href="https://twitter.com/intent/tweet?text=Need%20free%20school%20and%20college%20templates?%20Create%20CVs,%20Question%20Papers,%20Date%20Sheets,%20and%20more%20with%20EduToolsHub!%20https://edutoolshub.com" target="_blank" class="flex items-center gap-3 px-4 py-2.5 bg-[#1da1f2] hover:bg-[#1a91da] text-white text-sm font-semibold rounded-xl transition duration-200">
+              <i data-lucide="twitter" class="w-4 h-4"></i> Post on Twitter / X
+            </a>
+            <a href="https://facebook.com/sharer/sharer.php?u=https://edutoolshub.com" target="_blank" class="flex items-center gap-3 px-4 py-2.5 bg-[#1877f2] hover:bg-[#166fe5] text-white text-sm font-semibold rounded-xl transition duration-200">
+              <i data-lucide="facebook" class="w-4 h-4"></i> Share on Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="w-full flex justify-center">
+          <div id="banner-300-250-ad"></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-6 text-center text-sm border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>&copy; 2026 EduToolsHub. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+        <a href="about.html" class="hover:text-white transition">About Us</a>
+        <a href="contact.html" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Include Adsterra System Script -->
+  <script src="ads.js"></script>
+  <script>
+    // Initialize icons and render ads
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+
+      // Render Ads dynamically
+      if (window.EduToolsAds) {
+        window.EduToolsAds.render320x50('sticky-top-ad');
+        window.EduToolsAds.renderNativeBanner('native-ad-container');
+        window.EduToolsAds.render300x250('banner-300-250-ad');
+        window.EduToolsAds.initBackgroundAds();
+      }
+    });
+
+    // Handle Smartlink navigation
+    function handleCreateAnother() {
+      if (window.EduToolsAds) {
+        window.EduToolsAds.handleSmartlink('index.html');
+      } else {
+        window.location.href = 'index.html';
+      }
+    }
+
+    function handleGoHome() {
+      window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

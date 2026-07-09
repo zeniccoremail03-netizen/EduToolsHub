@@ -1,0 +1,6 @@
+{
+  "name": "EduToolsHub",
+  "description": "Free School & College Templates, PDF, PNG & JPG Export - A complete free tools website for students, teachers, schools, colleges, and academies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

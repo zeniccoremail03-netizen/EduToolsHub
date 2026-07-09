@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /download-complete.html
+
+Sitemap: https://edutoolshub.com/sitemap.xml
